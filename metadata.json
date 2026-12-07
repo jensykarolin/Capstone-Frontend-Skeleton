@@ -1,0 +1,6 @@
+{
+  "name": "Meridian — Capstone Frontend Skeleton",
+  "description": "A clean, responsive frontend interface skeleton for the FE-04 capstone assignment featuring multi-route navigation, reusable UI components, and a live API health check screen.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
